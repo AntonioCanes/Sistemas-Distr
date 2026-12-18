@@ -1,0 +1,17 @@
+test_cantidad_invalida (test_integracion.Integracion.test_cantidad_invalida) ... ok
+test_compra_inconsistente_no_descontara_existencias (test_integracion.Integracion.test_compra_inconsistente_no_descontara_existencias) ... ok
+test_comprar_valores_guia_y_existencias_insuficientes (test_integracion.Integracion.test_comprar_valores_guia_y_existencias_insuficientes) ... ok
+test_compras_concurrentes_no_sobrevenden (test_integracion.Integracion.test_compras_concurrentes_no_sobrevenden) ... ok
+test_credenciales_incorrectas_no_descontaran_saldo (test_integracion.Integracion.test_credenciales_incorrectas_no_descontaran_saldo) ... ok
+test_datos_texto_del_formulario (test_integracion.Integracion.test_datos_texto_del_formulario) ... ok
+test_decimales_exactos (test_integracion.Integracion.test_decimales_exactos) ... ok
+test_importes_invalidos (test_integracion.Integracion.test_importes_invalidos) ... ok
+test_pagar_valores_guia_y_saldo_insuficiente (test_integracion.Integracion.test_pagar_valores_guia_y_saldo_insuficiente) ... ok
+test_protocolo_http (test_integracion.Integracion.test_protocolo_http) ... ok
+test_salud_y_metodo_incorrecto (test_integracion.Integracion.test_salud_y_metodo_incorrecto) ... ok
+test_solicitudes_concurrentes_no_sobregiran (test_integracion.Integracion.test_solicitudes_concurrentes_no_sobregiran) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 6.047s
+
+OK

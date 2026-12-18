@@ -1,0 +1,4 @@
+Pagar     HTTP 200   true    TRANSACCIÓN EXITOSA
+Comprar   HTTP 200   true    COMPRA EXITOSA
+Pagar     HTTP 200   false   FALLÓ LA TRANSACCIÓN
+Comprar   HTTP 200   false   FALLÓ LA COMPRA

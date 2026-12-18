@@ -1,0 +1,5 @@
+Pagar: true → TRANSACCIÓN EXITOSA
+Comprar: true → COMPRA EXITOSA
+Pagar: false → FALLÓ LA TRANSACCIÓN
+Comprar: false → FALLÓ LA COMPRA
+VERIFICACIÓN CORRECTA: 4 de 4 casos.
